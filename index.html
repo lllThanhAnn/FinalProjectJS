@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+        #image {
+            width: 700px;
+            height: 400px;
+            margin: 30px auto;
+            border: 5px solid #333;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+            color: white;
+            font-size: 26px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+        .preview {
+            width: 160px;
+            margin: 12px;
+            cursor: pointer;
+            border: 3px solid #ddd;
+            transition: all 0.3s;
+        }
+        .preview:hover, .preview:focus {
+            transform: scale(1.1);
+            border-color: #0066cc;
+            outline: 3px solid #0066cc;
+        }
+    </style>
+</head>
+<body onload="addTabFocus()">
+
+    <h1>Interactive Photo Gallery</h1>
+    
+    <div id="image">
+        Hover over an image below to display here.
+    </div>
+
+    <h2>Preview Images</h2>
+    
+    <img class="preview" src="https://picsum.photos/id/20/600/400"   alt="Person styling with a bandana" 
+         onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    
+    <img class="preview" src="https://picsum.photos/id/1015/600/400" alt="Beautiful mountain landscape" 
+         onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    
+    <img class="preview" src="https://picsum.photos/id/237/600/400"  alt="Cute dog sitting on grass" 
+         onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    
+    <img class="preview" src="https://picsum.photos/id/180/600/400"  alt="Snowy mountain peak at sunrise" 
+         onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    
+    <img class="preview" src="https://picsum.photos/id/201/600/400"  alt="City skyline at night" 
+         onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    
+    <img class="preview" src="https://picsum.photos/id/251/600/400"  alt="Calm lake with reflection" 
+         onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <script src="gallery.js"></script>
+</body>
+</html>
